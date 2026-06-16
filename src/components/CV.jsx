@@ -4,7 +4,7 @@ const data = {
   name: "S. Sravani",
   location: "Nellore, Andhra Pradesh",
   phone: "X",
-  email: "sravani@email.com",
+  email: "sravani@gmail.com",
   objective: "To pursue a challenging career in a dynamic organization where I can apply my technical skills, problem-solving abilities, and passion for innovation to contribute effectively to organizational goals while continuously enhancing my knowledge in cutting-edge technologies.",
   education: [
     { level: "B.Tech", institution: "KL University", year: "2025 - 2026", score: "9.87 CGPA", icon: "fa-graduation-cap" },
