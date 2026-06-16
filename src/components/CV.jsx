@@ -7,9 +7,9 @@ const data = {
   email: "sravani@email.com",
   objective: "To pursue a challenging career in a dynamic organization where I can apply my technical skills, problem-solving abilities, and passion for innovation to contribute effectively to organizational goals while continuously enhancing my knowledge in cutting-edge technologies.",
   education: [
-    { level: "B.Tech", institution: "KL University", year: "2020 - 2024", score: "9.87 CGPA", icon: "fa-graduation-cap" },
-    { level: "Intermediate (12th)", institution: "Krishna Chaitanya Junior College", year: "2018 - 2020", score: "988 Marks", icon: "fa-book-open" },
-    { level: "SSC (10th)", institution: "Z.P.P.G.H.S", year: "2018", score: "562 Marks", icon: "fa-school" }
+    { level: "B.Tech", institution: "KL University", year: "2025 - 2026", score: "9.87 CGPA", icon: "fa-graduation-cap" },
+    { level: "Intermediate (12th)", institution: "Krishna Chaitanya Junior College", year: "2023 - 2025", score: "988 Marks", icon: "fa-book-open" },
+    { level: "SSC (10th)", institution: "Z.P.P.G.H.S", year: "2022", score: "562 Marks", icon: "fa-school" }
   ],
   skills: ["Java", "Spring Boot", "React JS", "SQL", "REST API", "HTML/CSS", "Git"],
   projects: [
